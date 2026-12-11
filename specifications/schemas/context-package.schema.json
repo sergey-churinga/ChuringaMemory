@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChuringaMemory Context Package",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "package_id",
+    "project_id",
+    "task",
+    "memory_revision",
+    "record_ids",
+    "source_ids",
+    "unresolved_identifiers",
+    "relations",
+    "records",
+    "selection",
+    "omission_reasons",
+    "coverage_by_type",
+    "unresolved_links",
+    "omitted_links",
+    "omitted_record_ids",
+    "truncated",
+    "output_constraints",
+    "known_gaps",
+    "epistemic_notice"
+  ],
+  "properties": {
+    "package_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task": {
+      "type": "string"
+    },
+    "memory_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_ids": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_ids": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "unresolved_identifiers": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "relations": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "record.schema.json#/$defs/relation"
+      }
+    },
+    "records": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "record.schema.json#/$defs/wire-record"
+      }
+    },
+    "selection": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "#/$defs/selection"
+      }
+    },
+    "omission_reasons": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "#/$defs/selection"
+      }
+    },
+    "coverage_by_type": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "unresolved_links": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "omitted_links": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "omitted_record_ids": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "output_constraints": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "known_gaps": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "epistemic_notice": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "priority",
+        "reason"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string"
+        },
+        "priority": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

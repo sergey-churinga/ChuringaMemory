@@ -1,0 +1,49 @@
+version = 1
+
+[[annotations]]
+path = [
+  "README.md",
+  "README.ru.md",
+  "LICENSE",
+  "COPYRIGHT.md",
+  "TRADEMARKS.md",
+  "SECURITY.md",
+  "CONTRIBUTING.md",
+  "THIRD_PARTY_NOTICES.md",
+  "ROADMAP.md",
+  "examples/README.md",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Siarhei Rybkin"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = [
+  "REUSE.toml",
+  "specifications/record-format.md",
+  "specifications/context-package.md",
+  "specifications/mcp.md",
+  "specifications/workspace-http.md",
+  "specifications/p2-lifecycle.md",
+  "specifications/backup-recovery.md",
+  "specifications/schemas/record.schema.json",
+  "specifications/schemas/context-package.schema.json",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Siarhei Rybkin"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+  "examples/northstar-demo/OVW-001-project-map.md",
+  "examples/northstar-demo/SRC-001-launch-brief.md",
+  "examples/northstar-demo/DEC-001-offline-first.md",
+  "examples/northstar-demo/EVT-001-field-test-failure.md",
+  "examples/northstar-demo/EVT-002-decision-refined.md",
+  "examples/northstar-demo/TASK-001-retest-offline-queue.md",
+  "examples/northstar-demo/UNK-001-sync-conflict-policy.md",
+  "examples/northstar-demo/MIST-001-overconfident-sync-summary.md",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Siarhei Rybkin"
+SPDX-License-Identifier = "CC0-1.0"

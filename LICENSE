@@ -1,0 +1,68 @@
+# ChuringaMemory Licensing Policy
+
+Copyright © 2026 Siarhei Rybkin.
+
+ChuringaMemory is a proprietary commercial software platform with an open ecosystem.
+
+## 1. Proprietary Software
+
+The commercial implementations of the following components are proprietary:
+
+- ChuringaMemory Engine
+- ChuringaMemory Workspace
+- ChuringaMemory Bridge
+- ChuringaMemory Resource Intelligence
+
+Except for materials expressly released under an open license, no rights to reproduce, modify, redistribute, or commercially exploit these implementations are granted by this repository.
+
+Use of distributed commercial software is governed by its applicable software license agreement.
+
+## 2. Open Technical Materials
+
+Technical specifications, public interfaces, schemas, SDKs, and integration code examples expressly designated as open technical materials are licensed under the Apache License, Version 2.0.
+
+https://www.apache.org/licenses/LICENSE-2.0
+
+## 3. Public User Documentation
+
+Materials expressly designated as public user documentation are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+## 4. Synthetic Data
+
+Synthetic datasets expressly designated for unrestricted public use are released under CC0 1.0 Universal, subject to applicable law.
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Only reviewed and specifically approved datasets may receive this designation.
+
+## 5. User Data and Ownership
+
+ChuringaMemory claims no ownership of user-created project memory or other user content merely because it is stored or processed by the platform.
+
+Access to user-owned memory, data export, basic backup, and recovery will remain independent of paid subscription status.
+
+Users remain responsible for respecting third-party rights in their data.
+
+## 6. Brand Assets
+
+The ChuringaMemory and Churinga names, associated logos, visual identity, and brand expressions are governed separately by the brand usage policy in TRADEMARKS.md.
+
+Open licenses granted to technical materials or documentation do not imply authorization to represent an independent product as an official ChuringaMemory product.
+
+## 7. Third-Party Materials
+
+Third-party materials remain subject to their respective licenses and applicable rights.
+
+Relevant notices are provided in THIRD_PARTY_NOTICES.md and accompanying license files.
+
+## 8. License Identification
+
+The applicable license is determined by the explicit designation of each file, directory, or distributed component. File-specific assignments for this repository are recorded in REUSE.toml.
+
+Full texts of applicable public licenses are provided in the LICENSES directory.
+
+Materials without an explicit open-license designation are not automatically released under an open license.
+
+All rights not expressly granted are reserved, subject to applicable law. Nothing in this policy adds restrictions to rights granted by the applicable public licenses.
