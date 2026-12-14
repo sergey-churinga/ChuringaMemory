@@ -163,6 +163,25 @@
     },
     "epistemic_notice": {
       "type": "string"
+    },
+    "completeness": {
+      "enum": [
+        "complete",
+        "incomplete",
+        "unknown"
+      ]
+    },
+    "omitted_required_record_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unavailable_required_record_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   },
   "$defs": {
@@ -183,6 +202,9 @@
         },
         "reason": {
           "type": "string"
+        },
+        "required": {
+          "type": "boolean"
         }
       }
     }
