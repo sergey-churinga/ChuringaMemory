@@ -4,6 +4,8 @@
 
 [Русская версия](README.ru.md)
 
+**Windows x64 Early Access is in preparation.** A public Windows distribution is not yet available. **[GitHub Releases](https://github.com/sergey-churinga/ChuringaMemory/releases)**
+
 **What if AI agents could forget their conversations without forgetting their work?**
 
 ChuringaMemory is a local-first platform for AI agent memory, context management, and continuity.
@@ -171,8 +173,6 @@ Understanding and optimizing the resources required for sustained agent workflow
 Exploring selective forgetting, accumulated experience, contradictions, knowledge relevance, and context formation.
 
 ## Development Status
-
-ChuringaMemory is currently preparing for its first public software release.
 
 Core memory and context capabilities have been implemented. Integration, installation, and recovery workflows are undergoing validation.
 
