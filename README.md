@@ -4,195 +4,75 @@
 
 [Русская версия](README.ru.md)
 
-**Windows x64 Early Access is in preparation.** A public Windows distribution is not yet available. **[GitHub Releases](https://github.com/sergey-churinga/ChuringaMemory/releases)**
+AI has changed the pace of our work. We can tackle complex tasks, pursue several projects at once, and work with different agents.
 
-**What if AI agents could forget their conversations without forgetting their work?**
+But the longer and more complex a project becomes, the harder it is to hold it together. Chats end. Context windows fill up. Decisions are forgotten. The threads of our work intertwine, break, and get lost. And increasingly, it is up to us to piece together what has already been done.
 
-ChuringaMemory is a local-first platform for AI agent memory, context management, and continuity.
+**ChuringaMemory brings those threads back.**
 
-Your agents may change.
-Your models may change.
-Your sessions may end.
+It is a local, long-term memory system for AI agents, designed to preserve a project's history, decisions, relationships, accumulated experience, and unfinished work.
 
-**Your work continues.**
+Agents may change. Models may change. Conversations may end.
 
-## The Problem
+**The work continues.**
 
-AI agents are becoming increasingly capable. Yet sustained work across sessions, models, and development environments remains a challenge.
+## How it works
 
-Context windows fill up. Decisions are lost. Outdated assumptions return. New agents inherit fragments of information without understanding the reasoning behind them.
+Imagine spending several months working with AI on a book, a piece of software, or a research project. Along the way, you have made hundreds of decisions, set some ideas aside, and developed others. Some tasks are complete; others remain open.
 
-Too often, humans become the memory managers of their own AI systems.
+You close one chat and start another. Perhaps with a different model.
 
-ChuringaMemory is designed to change that.
+Instead of recounting the entire history of the project, you connect ChuringaMemory. The agent retrieves the context it needs to continue: current decisions, constraints, sources, and unresolved tasks. When necessary, it can read the original records in greater detail.
 
-## Memory Is More Than Information
+You do not need to carry the entire conversation forward. You need to preserve what makes it possible to continue the work.
 
-Information describes what happened.
+**A new conversation. The same project.**
 
-Experience changes how we act next.
+## Memory you can manage
 
-ChuringaMemory is designed to preserve not only information, but also the structure of accumulated experience:
+ChuringaMemory has three core components:
 
-- Decisions and their reasoning.
-- Relationships between knowledge and tasks.
-- Project constraints and architectural principles.
-- Changes, contradictions, and unresolved questions.
-- The origin and history of knowledge.
+- **Engine** stores project knowledge, retrieves relevant records, and assembles context for the task at hand.
+- **MCP** connects memory to compatible AI agents, regardless of the model they use. Integration has been tested with Codex and DeepSeek Harness.
+- **Workspace** gives you a clear view of your memory, its connections and sources, and the changes proposed by your agents. You decide what becomes part of the accepted memory.
 
-Long-term memory and immediate working context are treated as distinct but interconnected layers.
+Memory should be transparent. An agent can propose a change, but it does not become part of the accepted memory without explicit approval through the review process.
 
-The goal is not to remember everything. It is to preserve what matters without overwhelming the agent.
+**The agent works. The human sets the direction.**
 
-## Agent First. Human Governed.
+## Your memory belongs to you
 
-The agent works. The human sets the direction.
+ChuringaMemory stores project memory locally. It exists independently of any particular chat, model, or AI provider.
 
-ChuringaMemory is designed around agents as active participants in knowledge management.
+You can explore your records, export your data, create encrypted backups, and recover your project on another computer. When you connect an external AI model, the relevant context is shared according to your integration settings.
 
-Agents can retrieve relevant knowledge, assemble working context, and propose memory updates through supported interfaces.
+We are not trying to make agents remember everything. We want to preserve what matters and make it available when it matters. This lays the foundation for more efficient, continuous work and makes it possible to trace decisions back to their sources.
 
-Humans retain ownership, authority, and control over their data and accepted changes.
+## A free foundation
 
-Memory management should support human creativity and decision-making, not become another administrative burden.
+The base edition of ChuringaMemory is free for personal and internal commercial use. Local memory, context management, agent integration, data export, basic backup, and recovery are available without a subscription.
 
-## Architecture
+In the future, ChuringaMemory Plus will offer advanced agent coordination and resource optimization. The free edition will remain a fully usable product in its own right.
 
-### ChuringaMemory Engine
+## Try ChuringaMemory
 
-The local memory and context foundation.
+Our first Early Access release is designed for Windows x64. We invite anyone working on long-term projects with AI to try it in their everyday work and share their experience.
 
-- Project-scoped memory.
-- Structured knowledge records.
-- Relationships and dependencies.
-- Knowledge retrieval.
-- Task-oriented context assembly.
-- Controlled memory updates.
-- Change history and provenance.
+- [License terms](TERMS.en.md) · [Русская версия условий](TERMS.ru.md). Please read the terms before downloading.
+- [Download ChuringaMemory](https://github.com/sergey-churinga/ChuringaMemory/releases).
+- Quick Start guides in English and Russian are included.
 
-### MCP Integration
+Early Access is a starting point, not the finished product. As we continue developing ChuringaMemory, we are especially interested in how easily real users can get started, pick up where they left off, and keep their work moving forward.
 
-A connection between ChuringaMemory and compatible AI agents through the Model Context Protocol.
+## Documentation and licensing
 
-Agents can retrieve project knowledge and build relevant working context without relying exclusively on conversation history.
+- [Technical specifications](specifications/)
+- [Examples](examples/)
+- [Roadmap](ROADMAP.md)
+- [Security](SECURITY.md)
+- [License policy](LICENSE) · [Copyright](COPYRIGHT.md) · [Brand policy](TRADEMARKS.md)
 
-### ChuringaMemory Workspace
-
-A human-facing environment for exploring, understanding, and governing agent memory.
-
-The planned first release brings together:
-
-- **Home:** project overview and activity.
-- **Explorer:** structured memory navigation.
-- **Context Lab:** context assembly and inspection.
-- **Memory Management:** review of proposed changes and memory history.
-
-### Backup & Recovery
-
-Memory should survive the loss of a device, account, or development environment.
-
-ChuringaMemory includes encrypted backup and portable recovery mechanisms designed to reduce dependence on a single system.
-
-## Continuity in Practice
-
-Imagine a project developed over several months.
-
-Thousands of decisions have been made. Architectural principles have evolved. Mistakes have been investigated and corrected.
-
-A development session ends.
-
-A new agent enters the project.
-
-Instead of reconstructing the entire conversation history, the agent retrieves relevant decisions, constraints, dependencies, and current project context.
-
-The conversation is new.
-
-The work is not.
-
-## Your Memory Belongs to You
-
-ChuringaMemory follows a local-first philosophy.
-
-Your canonical project memory remains under your control.
-
-- Human-readable memory formats.
-- Local storage.
-- Project-scoped access.
-- Data portability.
-- Independent backup and recovery.
-
-Access to your own memory, data export, basic backup, and recovery will not depend on a paid subscription.
-
-External AI providers may receive context when their services are used, according to the selected integration and configuration.
-
-## An Open Ecosystem
-
-ChuringaMemory is a commercial platform built around an open ecosystem.
-
-We believe that interoperability should not require surrendering ownership of your knowledge.
-
-Public technical specifications, interfaces, schemas, and integration examples are intended to support independent developers and third-party integrations.
-
-The core commercial implementation remains proprietary.
-
-## Product Editions
-
-### Free | Memory & Continuity
-
-The foundation for independent, continuous work with AI agents.
-
-Local memory, project knowledge, context management, supported agent integration, data portability, and basic backup and recovery.
-
-### Plus | Resource Intelligence
-
-Planned advanced capabilities for more demanding workflows:
-
-- Context and resource analytics.
-- Context optimization.
-- Resource consumption insights.
-- Intelligent agent coordination.
-
-The Free edition is intended to remain a meaningful standalone product.
-
-## Beyond Memory
-
-ChuringaMemory is also an ongoing exploration of how artificial intelligence can accumulate experience and maintain continuity.
-
-Our development directions include:
-
-### ChuringaMemory Bridge
-
-Cross-environment communication and coordination between AI agents.
-
-### Resource Intelligence
-
-Understanding and optimizing the resources required for sustained agent workflows.
-
-### Memory Research
-
-Exploring selective forgetting, accumulated experience, contradictions, knowledge relevance, and context formation.
-
-## Development Status
-
-Core memory and context capabilities have been implemented. Integration, installation, and recovery workflows are undergoing validation.
-
-Some Workspace capabilities are still being integrated and tested.
-
-Installation packages and user documentation will accompany the software release.
-
-ChuringaMemory Bridge and advanced Resource Intelligence capabilities remain under development.
-
-## Licensing
-
-ChuringaMemory follows a proprietary commercial model with an open ecosystem.
-
-- Core commercial software: proprietary.
-- Designated public technical materials: Apache License 2.0.
-- Designated public user documentation: CC BY 4.0.
-- Designated, cleared synthetic datasets: CC0 1.0.
-- Brand assets: separate brand usage policy.
-
-Licensing applies according to the designation of individual materials. See [LICENSE](LICENSE) and [REUSE.toml](REUSE.toml).
+The core software is proprietary. Designated public technical materials, user documentation, and synthetic datasets have separate open licenses as specified in the license policy. Third-party components retain their applicable licenses.
 
 ## Founder & Developer
 
@@ -200,12 +80,4 @@ Licensing applies according to the designation of individual materials. See [LIC
 
 Copyright © 2026 Siarhei Rybkin.
 
----
-
-We are not building ChuringaMemory so that artificial intelligence can remember everything.
-
-We are building it so that accumulated experience does not disappear when a conversation ends.
-
-**ChuringaMemory**
-
-*The art of continuity.*
+*ChuringaMemory. The art of continuity.*
