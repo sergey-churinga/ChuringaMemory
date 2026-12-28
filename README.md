@@ -28,6 +28,12 @@ You do not need to carry the entire conversation forward. You need to preserve w
 
 **A new conversation. The same project.**
 
+## Quick Start
+
+Chats end; projects continue. ChuringaMemory keeps accepted decisions, sources, and open work in local project memory, so a compatible agent can pick up the thread in a fresh session.
+
+[Download Early Access 0.1.1 for Windows x64](https://github.com/sergey-churinga/ChuringaMemory/releases/tag/v0.1.1-early-access) · [Try the Northstar handoff](docs/TRY_CHURINGAMEMORY.md)
+
 ## Memory you can manage
 
 ChuringaMemory has three core components:
