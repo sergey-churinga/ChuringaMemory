@@ -32,7 +32,7 @@
 
 Чаты заканчиваются, проекты продолжаются. ChuringaMemory сохраняет принятые решения, источники и открытые задачи в локальной памяти проекта, чтобы совместимый ИИ-агент мог продолжить работу в новой сессии.
 
-[Скачать Early Access 0.1.1 для Windows x64](https://github.com/sergey-churinga/ChuringaMemory/releases/tag/v0.1.1-early-access) · [Попробовать сценарий Northstar](docs/TRY_CHURINGAMEMORY.md)
+[Скачать Early Access 0.1.2 для Windows x64](https://github.com/sergey-churinga/ChuringaMemory/releases/tag/v0.1.2-early-access) · [Попробовать сценарий Northstar](docs/TRY_CHURINGAMEMORY.md)
 
 ## Память, которой можно управлять
 
