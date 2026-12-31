@@ -50,7 +50,7 @@ env = { CM_ROOT = "C:/ChuringaMemory/memory" }
 
 Start a fresh Codex session with this MCP configuration. Replace the record placeholders below with the **actual IDs shown by Workspace for records you accepted**; do not assume the source-file IDs were preserved.
 
-> Use ChuringaMemory to continue project `northstar-demo`. First retrieve its accepted context. Read the accepted result record `<ACCEPTED_RESULT_ID>` and open follow-up record `<ACCEPTED_TASK_ID>` by these exact IDs. Explain what the fictional field test showed, what the current offline-conflict decision requires, and what remains to be done. Identify the open question and correct any claim that a production failure occurred. Cite the accepted records you used.
+> Use ChuringaMemory to continue project `<WORKSPACE_PROJECT_ID>`. First retrieve its accepted context. Read the accepted result record `<ACCEPTED_RESULT_ID>` and open follow-up record `<ACCEPTED_TASK_ID>` by these exact IDs. Explain what the fictional field test showed, what the current offline-conflict decision requires, and what remains to be done. Identify the open question and correct any claim that a production failure occurred. Cite the accepted records you used.
 
 **Expected handoff:** the new chat should explain that the fictional story has two offline drafts for the same time slot and a duplicate after synchronization; the current decision is to preserve both candidates and ask a coordinator to resolve the conflict; the retest task is still open; and precedence, notification timing, and audit details remain unresolved. It must not describe this as a real test or production incident.
 
@@ -120,7 +120,7 @@ env = { CM_ROOT = "C:/ChuringaMemory/memory" }
 
 Откройте новый сеанс Codex с этой настройкой MCP. Замените заполнители ниже **фактическими ID записей, которые Workspace показал после принятия**; не предполагайте, что ID исходных файлов сохранились.
 
-> Используй ChuringaMemory для продолжения проекта `northstar-demo`. Сначала восстанови принятый контекст. Прочитай по точным ID принятую запись с результатом `<ACCEPTED_RESULT_ID>` и открытую запись со следующей задачей `<ACCEPTED_TASK_ID>`. Объясни, что показало вымышленное полевое испытание, чего требует текущее решение по офлайн-конфликтам и что ещё нужно сделать. Назови открытый вопрос и исправь любые утверждения о сбое в production. Укажи использованные принятые записи.
+> Используй ChuringaMemory для продолжения проекта `<WORKSPACE_PROJECT_ID>`. Сначала восстанови принятый контекст. Прочитай по точным ID принятую запись с результатом `<ACCEPTED_RESULT_ID>` и открытую запись со следующей задачей `<ACCEPTED_TASK_ID>`. Объясни, что показало вымышленное полевое испытание, чего требует текущее решение по офлайн-конфликтам и что ещё нужно сделать. Назови открытый вопрос и исправь любые утверждения о сбое в production. Укажи использованные принятые записи.
 
 **Ожидаемая передача:** новый чат должен объяснить, что в вымышленной истории две офлайн-записи занимают один временной слот и после синхронизации отображаются как дубликат; текущее решение — сохранить обе записи-кандидата и передать конфликт координатору; задача повторного испытания остаётся открытой; приоритет конфликтующих записей, время уведомления и детали аудита не определены. Нельзя описывать это как реальное испытание или инцидент в production.
 
