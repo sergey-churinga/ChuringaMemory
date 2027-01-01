@@ -9,27 +9,19 @@ This guide is for the downloadable **Windows x64** release.
 1. Read the [English](https://github.com/sergey-churinga/ChuringaMemory/blob/main/TERMS.en.md) or [Russian](https://github.com/sergey-churinga/ChuringaMemory/blob/main/TERMS.ru.md) terms before first launch.
 2. Download [Early Access 0.1.2](https://github.com/sergey-churinga/ChuringaMemory/releases/tag/v0.1.2-early-access): [`ChuringaMemory-EarlyAccess-0.1.2-20261231-windows-x64.zip`](https://github.com/sergey-churinga/ChuringaMemory/releases/download/v0.1.2-early-access/ChuringaMemory-EarlyAccess-0.1.2-20261231-windows-x64.zip). Its SHA-256 is `a2a98acf7a7e65c986a2d60d2c9b0db787426742a62ed8aabedd00755c5c1670` (also listed in [`SHA256SUMS.txt`](https://github.com/sergey-churinga/ChuringaMemory/releases/download/v0.1.2-early-access/SHA256SUMS.txt)).
 3. Extract the **entire ZIP** to a writable folder. The Northstar files are not included in the ZIP; get them from the [public example](https://github.com/sergey-churinga/ChuringaMemory/tree/main/examples/northstar-demo). The ZIP includes `QUICKSTART.en.md` and `QUICKSTART.ru.md`; this guide adds the Northstar handoff to those instructions.
-4. To use a project named **Northstar Demo**, register it in a new memory folder **before** starting Workspace. Open PowerShell in the extracted folder and run:
-
-   ```powershell
-   $memory = Join-Path (Get-Location) 'memory'
-   .\cm.exe init --root $memory --project-id northstar-demo --title "Northstar Demo"
-   ```
-
-   This initializes a new memory root with its first project. This is an extra, pre-launch CLI setup verified with the 0.1.2 executable; it is **not** a step in the ZIP Quick Start. The included Quick Start's normal first launch creates **My project** (`my-project`) and supports using that starter or another already-registered project. Do not first run **Open Workspace.cmd** if you want this new root to contain **Northstar Demo**: the renewable owner session cannot create projects after launch. If you have already launched this copy, use its existing registered project; do not overwrite its `memory` folder.
 
 ## 2. Open Workspace and confirm its owner tab
 
-1. Run **Open Workspace.cmd** and keep the launcher console open. Alternatively, from PowerShell run `.\Start-Workspace.ps1`; add `-NoBrowser` to print the local URL and open it manually.
-2. Open the registered **Northstar Demo** project and its **Suggestions** section. Choose **Pair this tab with the launcher**.
+1. Run **Open Workspace.cmd** and keep the launcher console open. On first launch, Workspace creates `memory` beside `cm.exe` and registers **My project** (`my-project`). Alternatively, from PowerShell run `.\Start-Workspace.ps1`; add `-NoBrowser` to print the local URL and open it manually.
+2. Open **My project** and its **Suggestions** section. Choose **Pair this tab with the launcher**.
 3. Compare all 64 characters of the fingerprint shown in the Workspace tab with the fingerprint in the launcher console. Only if they match exactly, type uppercase `Y` in the console and press Enter; then choose **Approved in the launcher** in the tab. If they differ, leave the request unapproved.
-4. Owner access is active in one tab at a time. It can renew while the launcher stays open. After reloading the tab or moving access to another tab, pair again and confirm the new fingerprint; approval replaces the previous tab's access. The session covers only projects registered when the launcher starts. Closing the launcher closes the local service.
+4. Owner access is active in one tab at a time. Access renews automatically in the paired tab while the launcher stays open. After reloading the tab or moving access to another tab, pair again and confirm the new fingerprint; approval replaces the previous tab's access. The session covers only projects registered when the launcher starts and cannot create new projects. If this is an existing installation, use a registered project and carry its actual ID through the remaining steps. Closing the launcher closes the local service.
 
 ## 3. Try the Northstar P2 handoff in Workspace
 
 The [example index](https://github.com/sergey-churinga/ChuringaMemory/blob/main/examples/README.md) describes eight CC0-1.0 synthetic records: a project map, brief, decision, two events, an open task, an unknown, and a recorded mistake. The characters and field-test story are fictional; no real test or production failure is claimed.
 
-Download the eight Markdown files from [`examples/northstar-demo`](https://github.com/sergey-churinga/ChuringaMemory/tree/main/examples/northstar-demo) to a local folder. In Workspace, open **Project setup**, enter the folder path, choose **Browse files**, and select a few UTF-8 text or Markdown files. Start a local Ollama installation with a model installed, choose **Find local Ollama models**, select an available model, and choose **Analyze selected files**. Ollama and its models are separate installs; `qwen2.5:3b` was used in the local acceptance setup.
+Download the eight Markdown files from [`examples/northstar-demo`](https://github.com/sergey-churinga/ChuringaMemory/tree/main/examples/northstar-demo) to a local folder. With **My project** (`my-project`) selected in the paired tab, open **Project setup**, enter the folder path, choose **Browse files**, and select a few UTF-8 text or Markdown files. Start a local Ollama installation with a model installed, choose **Find local Ollama models**, select an available model, and choose **Analyze selected files**. Ollama and its models are separate installs; `qwen2.5:3b` was used in the local acceptance setup.
 
 **First pass:** let Workspace analyze the selected documents, then review the suggestions in the Workspace/P2 queue. Keep the result tied to the fictional field-test event and retain the follow-up described in the source as an open task; do not mark it complete or create a duplicate just for the demo.
 
@@ -48,9 +40,9 @@ args = ["serve"]
 env = { CM_ROOT = "C:/ChuringaMemory/memory" }
 ```
 
-Start a fresh Codex session with this MCP configuration. Replace the record placeholders below with the **actual IDs shown by Workspace for records you accepted**; do not assume the source-file IDs were preserved.
+Start a fresh Codex session with this MCP configuration. Use `my-project` for the starter project, or substitute the actual ID of the registered project you used. Replace the record placeholders with **the actual IDs shown in Workspace after acceptance**. If the result or follow-up task did not appear, ask MCP to read a record you actually accepted and report the missing evidence instead of using the full prompt below.
 
-> Use ChuringaMemory to continue project `<WORKSPACE_PROJECT_ID>`. First retrieve its accepted context. Read the accepted result record `<ACCEPTED_RESULT_ID>` and open follow-up record `<ACCEPTED_TASK_ID>` by these exact IDs. Explain what the fictional field test showed, what the current offline-conflict decision requires, and what remains to be done. Identify the open question and correct any claim that a production failure occurred. Cite the accepted records you used.
+> Use ChuringaMemory to continue project `my-project`. First retrieve its accepted context. Read the accepted result record `<ACCEPTED_RESULT_ID>` and open follow-up record `<ACCEPTED_TASK_ID>` by these exact IDs. Explain what the fictional field test showed, what the current offline-conflict decision requires, and what remains to be done. Identify the open question and correct any claim that a production failure occurred. Cite the accepted records you used.
 
 **Expected handoff:** the new chat should explain that the fictional story has two offline drafts for the same time slot and a duplicate after synchronization; the current decision is to preserve both candidates and ask a coordinator to resolve the conflict; the retest task is still open; and precedence, notification timing, and audit details remain unresolved. It must not describe this as a real test or production incident.
 
@@ -79,27 +71,19 @@ This guide does not establish that Workspace imports the example's existing reco
 1. До первого запуска прочитайте [условия на русском](https://github.com/sergey-churinga/ChuringaMemory/blob/main/TERMS.ru.md) или [английском](https://github.com/sergey-churinga/ChuringaMemory/blob/main/TERMS.en.md).
 2. Скачайте [Early Access 0.1.2](https://github.com/sergey-churinga/ChuringaMemory/releases/tag/v0.1.2-early-access): [`ChuringaMemory-EarlyAccess-0.1.2-20261231-windows-x64.zip`](https://github.com/sergey-churinga/ChuringaMemory/releases/download/v0.1.2-early-access/ChuringaMemory-EarlyAccess-0.1.2-20261231-windows-x64.zip). SHA-256: `a2a98acf7a7e65c986a2d60d2c9b0db787426742a62ed8aabedd00755c5c1670` (значение также указано в [`SHA256SUMS.txt`](https://github.com/sergey-churinga/ChuringaMemory/releases/download/v0.1.2-early-access/SHA256SUMS.txt)).
 3. Распакуйте **весь ZIP** в папку, куда можно записывать файлы. Набор Northstar в ZIP не входит; его файлы доступны в [публичном примере](https://github.com/sergey-churinga/ChuringaMemory/tree/main/examples/northstar-demo). В ZIP есть `QUICKSTART.ru.md` и `QUICKSTART.en.md`; эта инструкция дополняет их сценарием передачи Northstar.
-4. Чтобы использовать проект **Northstar Demo**, зарегистрируйте его в новой папке памяти **до** запуска Workspace. Откройте PowerShell в распакованной папке и выполните:
-
-   ```powershell
-   $memory = Join-Path (Get-Location) 'memory'
-   .\cm.exe init --root $memory --project-id northstar-demo --title "Northstar Demo"
-   ```
-
-   Команда создаёт новую папку памяти с первым проектом. Это дополнительная предварительная настройка через CLI, проверенная с исполняемым файлом 0.1.2; в Quick Start из ZIP такого шага **нет**. Обычный первый запуск по комплектной инструкции создаёт проект **My project** (`my-project`); предлагается использовать его или другой уже зарегистрированный проект. Не запускайте перед этим **Open Workspace.cmd**, если хотите, чтобы новая папка содержала **Northstar Demo**: в продлеваемой сессии владельца нельзя создавать проекты после запуска. Если вы уже запускали эту копию, используйте существующий зарегистрированный проект; не перезаписывайте её папку `memory`.
 
 ## 2. Откройте Workspace и подтвердите вкладку владельца
 
-1. Запустите **Open Workspace.cmd** и оставьте окно запуска открытым. Либо откройте PowerShell в распакованной папке и выполните `.\Start-Workspace.ps1`; ключ `-NoBrowser` выведет локальный адрес для ручного открытия.
-2. Откройте зарегистрированный проект **Northstar Demo** и раздел **Suggestions / Предложения**. Нажмите **Pair this tab with the launcher / Связать вкладку с запуском**.
+1. Запустите **Open Workspace.cmd** и оставьте окно запуска открытым. При первом запуске рядом с `cm.exe` создаётся папка `memory` и регистрируется проект **My project** (`my-project`). Либо откройте PowerShell в распакованной папке и выполните `.\Start-Workspace.ps1`; ключ `-NoBrowser` выведет локальный адрес для ручного открытия.
+2. Откройте **My project** и раздел **Suggestions / Предложения**. Нажмите **Pair this tab with the launcher / Связать вкладку с запуском**.
 3. Сравните все 64 символа отпечатка во вкладке и в окне запуска. Только при полном совпадении введите в окне запуска заглавную латинскую `Y` и нажмите Enter, затем выберите **Approved in the launcher / Подтверждено в окне запуска** во вкладке. Если отпечатки различаются, не подтверждайте запрос.
-4. Доступ владельца действует одновременно только в одной вкладке и может продлеваться, пока открыто окно запуска. После перезагрузки вкладки или перехода в другую повторите привязку и подтвердите новый отпечаток; это заменит доступ прежней вкладки. Сессия охватывает только проекты, зарегистрированные на момент запуска. Закрытие окна запуска останавливает локальную службу.
+4. Доступ владельца действует только в одной вкладке. Пока окно запуска открыто, доступ в привязанной вкладке продлевается автоматически. После перезагрузки вкладки или перехода в другую повторите привязку и подтвердите новый отпечаток; подтверждение отзовёт доступ прежней вкладки. Сессия охватывает только проекты, зарегистрированные на момент запуска, и не позволяет создавать новые. Если вы используете уже настроенную копию, выберите зарегистрированный проект и используйте его фактический ID в последующих шагах. Закрытие окна запуска останавливает локальную службу.
 
 ## 3. Проверьте передачу Northstar P2 в Workspace
 
 В [описании примера](https://github.com/sergey-churinga/ChuringaMemory/blob/main/examples/README.md) перечислены восемь синтетических записей CC0-1.0: карта проекта, бриф, решение, два события, открытая задача, неизвестное и зафиксированная ошибка. Персонажи и история полевого испытания вымышлены; реальное испытание или сбой в production не заявляются.
 
-Скачайте восемь файлов Markdown из каталога [`examples/northstar-demo`](https://github.com/sergey-churinga/ChuringaMemory/tree/main/examples/northstar-demo) в локальную папку. В Workspace откройте **Project setup / Настройка проекта**, укажите путь к папке, нажмите **Browse files / Показать файлы** и выберите несколько текстовых файлов или файлов Markdown в UTF-8. Запустите локальный Ollama с установленной моделью, нажмите **Find local Ollama models / Найти локальные модели Ollama**, выберите доступную модель и нажмите **Analyze selected files / Начать анализ выбранных файлов**. Ollama и файлы моделей устанавливаются отдельно; в локальной приёмке использовалась `qwen2.5:3b`.
+Скачайте восемь файлов Markdown из каталога [`examples/northstar-demo`](https://github.com/sergey-churinga/ChuringaMemory/tree/main/examples/northstar-demo) в локальную папку. Выберите **My project** (`my-project`) в привязанной вкладке Workspace и откройте **Project setup / Настройка проекта**, укажите путь к папке, нажмите **Browse files / Показать файлы** и выберите несколько текстовых файлов или файлов Markdown в UTF-8. Запустите локальный Ollama с установленной моделью, нажмите **Find local Ollama models / Найти локальные модели Ollama**, выберите доступную модель и нажмите **Analyze selected files / Начать анализ выбранных файлов**. Ollama и файлы моделей устанавливаются отдельно; в локальной приёмке использовалась `qwen2.5:3b`.
 
 **Первый проход:** запустите анализ выбранных документов в Workspace, затем проверьте предложения в очереди Workspace/P2. Сохраните связь результата с вымышленным событием полевого испытания и оставьте описанную в источнике следующую задачу открытой; не отмечайте её выполненной и не создавайте дубликат ради демонстрации.
 
@@ -118,9 +102,9 @@ args = ["serve"]
 env = { CM_ROOT = "C:/ChuringaMemory/memory" }
 ```
 
-Откройте новый сеанс Codex с этой настройкой MCP. Замените заполнители ниже **фактическими ID записей, которые Workspace показал после принятия**; не предполагайте, что ID исходных файлов сохранились.
+Откройте новый сеанс Codex с этой настройкой MCP. Для стартового проекта используйте `my-project`. Если вы работали с другим зарегистрированным проектом, подставьте его фактический ID. Замените заполнители **фактическими ID записей, которые Workspace показал после принятия**. Если запись с результатом или следующая задача не появились, попросите MCP прочитать запись, которую вы действительно приняли, и указать, каких сведений не хватает.
 
-> Используй ChuringaMemory для продолжения проекта `<WORKSPACE_PROJECT_ID>`. Сначала восстанови принятый контекст. Прочитай по точным ID принятую запись с результатом `<ACCEPTED_RESULT_ID>` и открытую запись со следующей задачей `<ACCEPTED_TASK_ID>`. Объясни, что показало вымышленное полевое испытание, чего требует текущее решение по офлайн-конфликтам и что ещё нужно сделать. Назови открытый вопрос и исправь любые утверждения о сбое в production. Укажи использованные принятые записи.
+> Используй ChuringaMemory для продолжения проекта `my-project`. Сначала восстанови принятый контекст. Прочитай по точным ID принятую запись с результатом `<ACCEPTED_RESULT_ID>` и открытую запись со следующей задачей `<ACCEPTED_TASK_ID>`. Объясни, что показало вымышленное полевое испытание, чего требует текущее решение по офлайн-конфликтам и что ещё нужно сделать. Назови открытый вопрос и исправь любые утверждения о сбое в production. Укажи использованные принятые записи.
 
 **Ожидаемая передача:** новый чат должен объяснить, что в вымышленной истории две офлайн-записи занимают один временной слот и после синхронизации отображаются как дубликат; текущее решение — сохранить обе записи-кандидата и передать конфликт координатору; задача повторного испытания остаётся открытой; приоритет конфликтующих записей, время уведомления и детали аудита не определены. Нельзя описывать это как реальное испытание или инцидент в production.
 
